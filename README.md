@@ -55,6 +55,13 @@ An ad-free guitar chord viewer: crawls the songs I pick, uses an LLM to parse cl
 - **Tech:** TypeScript • Node.js • PostgreSQL • Google Gemini
 - **Live Demo:** [hopamchuan-crawler.vercel.app](https://hopamchuan-crawler.vercel.app) · **Source:** [hopamchuan-crawler](https://github.com/thanhthaonguyen680/hopamchuan-crawler)
 
+### 🎼 SoloTab
+
+An interactive guitar solo & melody tab library for self-learners: press play and the cursor follows every note on the staff and tab, with tempo control, section looping and a metronome. Add a song from a **Guitar Pro / MusicXML file or a Guitar Pro PDF** (the tab is read automatically), edit tabs visually in the admin, and let the community contribute songs.
+
+- **Tech:** Next.js • TypeScript • Tailwind CSS • Neon Postgres • alphaTab • pdf.js
+- **Live Demo:** [solotab.site](https://solotab.site) · **Source:** [solo-tab](https://github.com/thanhthaonguyen680/solo-tab)
+
 ### 🎓 SDET Bootcamp
 
 A 6-week self-study roadmap for QC/QA engineers moving toward SDET — JavaScript, Playwright, CI/CD and AI — with exercises solved right in the browser.
