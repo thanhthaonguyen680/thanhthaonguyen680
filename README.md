@@ -26,6 +26,13 @@ apps on the side.
 
 ## 🚀 Featured Projects
 
+### 🎼 SoloTab
+
+An interactive guitar solo & melody tab library for self-learners: press play and the cursor follows every note on the staff and tab, with tempo control, section looping and a metronome. Add a song from a **Guitar Pro / MusicXML file or a Guitar Pro PDF** (the tab is read automatically), edit tabs visually in the admin, and let the community contribute songs.
+
+- **Tech:** Next.js • TypeScript • Tailwind CSS • Neon Postgres • alphaTab • pdf.js
+- **Live Demo:** [solotab.site](https://solotab.site) · **Source:** [solo-tab](https://github.com/thanhthaonguyen680/solo-tab)
+
 ### 🧠 Voca English Memory
 
 **Learn vocabulary the way memory champions memorise.** Built around the **Memory Palace (Method of Loci)** technique: AI places each word in a room of your own mental house with a vivid image, then draws the **memory journey** you walk to recall them.
@@ -54,13 +61,6 @@ An ad-free guitar chord viewer: crawls the songs I pick, uses an LLM to parse cl
 
 - **Tech:** TypeScript • Node.js • PostgreSQL • Google Gemini
 - **Live Demo:** [hopamchuan-crawler.vercel.app](https://hopamchuan-crawler.vercel.app) · **Source:** [hopamchuan-crawler](https://github.com/thanhthaonguyen680/hopamchuan-crawler)
-
-### 🎼 SoloTab
-
-An interactive guitar solo & melody tab library for self-learners: press play and the cursor follows every note on the staff and tab, with tempo control, section looping and a metronome. Add a song from a **Guitar Pro / MusicXML file or a Guitar Pro PDF** (the tab is read automatically), edit tabs visually in the admin, and let the community contribute songs.
-
-- **Tech:** Next.js • TypeScript • Tailwind CSS • Neon Postgres • alphaTab • pdf.js
-- **Live Demo:** [solotab.site](https://solotab.site) · **Source:** [solo-tab](https://github.com/thanhthaonguyen680/solo-tab)
 
 ### 🎓 SDET Bootcamp
 
