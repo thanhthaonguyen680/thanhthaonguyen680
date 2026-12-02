@@ -24,53 +24,6 @@ apps on the side.
 
 ---
 
-## 🚀 Featured Projects
-
-### 🎼 SoloTab
-
-An interactive guitar solo & melody tab library for self-learners: press play and the cursor follows every note on the staff and tab, with tempo control, section looping and a metronome. Add a song from a **Guitar Pro / MusicXML file or a Guitar Pro PDF** (the tab is read automatically), edit tabs visually in the admin, and let the community contribute songs.
-
-- **Tech:** Next.js • TypeScript • Tailwind CSS • Neon Postgres • alphaTab • pdf.js
-- **Live Demo:** [solotab.site](https://solotab.site) · **Source:** [solo-tab](https://github.com/thanhthaonguyen680/solo-tab)
-
-### 🧠 Voca English Memory
-
-**Learn vocabulary the way memory champions memorise.** Built around the **Memory Palace (Method of Loci)** technique: AI places each word in a room of your own mental house with a vivid image, then draws the **memory journey** you walk to recall them.
-
-- **Tech:** Next.js • TypeScript • Supabase • Google Gemini
-- **Live Demo:** [voca-english-memory.vercel.app](https://voca-english-memory.vercel.app) · **Source:** [voca-english-memory](https://github.com/thanhthaonguyen680/voca-english-memory)
-
-### 🛍️ KHA — Fashion E-commerce Store
-
-A production online store for a fashion brand, with a full **admin panel**: catalog, cart, checkout and payments on the storefront; products, orders, customers and site settings on the admin side.
-
-- **Tech:** Next.js • TypeScript • Tailwind CSS • Supabase
-- **Live Demo:** [khaofficial.vn](https://khaofficial.vn/) · **Source:** private repository
-
-### 📋 Task Management System
-
-A business operations platform a company runs its daily work on: task boards with subtasks, photo/video proof and QR scanning, plus attendance, leave, payroll and bonus management with Excel/PDF exports.
-
-- **Impact:** Manages **2,000+ tasks** in production, with daily visit tracking.
-- **Tech:** Next.js • TypeScript • PostgreSQL • Tailwind CSS • Python
-- **Source:** private repository
-
-### 🎸 HopAmChuan Crawler
-
-An ad-free guitar chord viewer: crawls the songs I pick, uses an LLM to parse clean lyrics and chords, with key transposing and chord fingering diagrams.
-
-- **Tech:** TypeScript • Node.js • PostgreSQL • Google Gemini
-- **Live Demo:** [hopamchuan-crawler.vercel.app](https://hopamchuan-crawler.vercel.app) · **Source:** [hopamchuan-crawler](https://github.com/thanhthaonguyen680/hopamchuan-crawler)
-
-### 🎓 SDET Bootcamp
-
-A 6-week self-study roadmap for QC/QA engineers moving toward SDET — JavaScript, Playwright, CI/CD and AI — with exercises solved right in the browser.
-
-- **Tech:** JavaScript • Playwright • GitHub Pages
-- **Live Demo:** [thanhthaonguyen680.github.io/sdet-bootcamp](https://thanhthaonguyen680.github.io/sdet-bootcamp/) · **Source:** [sdet-bootcamp](https://github.com/thanhthaonguyen680/sdet-bootcamp)
-
----
-
 ## 🛠️ Tech Stack & Tools
 
 **Test Automation:**<br/>
@@ -100,3 +53,18 @@ A 6-week self-study roadmap for QC/QA engineers moving toward SDET — JavaScrip
 
 - Front-End Developer course (University of Science) • B.A. in Accounting (UEH)
 - TOEIC 700+ • Elementary Algorithm (Big-O Coding) • Tester certificate
+
+---
+
+<details>
+<summary><b>🚀 Featured Projects</b></summary>
+<br/>
+
+- 🎼 **[SoloTab](https://solotab.site)** — interactive guitar solo & melody tabs · [source](https://github.com/thanhthaonguyen680/solo-tab)
+- 🧠 **[Voca English Memory](https://voca-english-memory.vercel.app)** — vocabulary with the Memory Palace technique · [source](https://github.com/thanhthaonguyen680/voca-english-memory)
+- 🛍️ **[KHA](https://khaofficial.vn/)** — fashion e-commerce store with admin panel
+- 📋 **Task Management System** — tasks, attendance, payroll & bonus for a company (2,000+ tasks)
+- 🎸 **[HopAmChuan Crawler](https://hopamchuan-crawler.vercel.app)** — ad-free guitar chord viewer · [source](https://github.com/thanhthaonguyen680/hopamchuan-crawler)
+- 🎓 **[SDET Bootcamp](https://thanhthaonguyen680.github.io/sdet-bootcamp/)** — 6-week QA → SDET roadmap · [source](https://github.com/thanhthaonguyen680/sdet-bootcamp)
+
+</details>
