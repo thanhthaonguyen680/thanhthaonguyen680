@@ -24,31 +24,6 @@ apps on the side.
 
 ---
 
-## 🛠️ Tech Stack & Tools
-
-**Test Automation:**<br/>
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white)
-![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
-![TestNG](https://img.shields.io/badge/TestNG-CD6532?style=for-the-badge)
-
-**API, Visual & Cross-browser:**<br/>
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Newman](https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge)
-![Percy](https://img.shields.io/badge/Percy-9E66BF?style=for-the-badge&logo=percy&logoColor=white)
-![BrowserStack](https://img.shields.io/badge/BrowserStack-E66F32?style=for-the-badge)
-![GA4](https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
-
-**Languages:**<br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-
-
 ## 🎓 Education & Certifications
 
 - Front-End Developer course (University of Science) • B.A. in Accounting (UEH)
