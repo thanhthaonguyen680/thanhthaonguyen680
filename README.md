@@ -24,13 +24,6 @@ apps on the side.
 
 ---
 
-## 🎓 Education & Certifications
-
-- Front-End Developer course (University of Science) • B.A. in Accounting (UEH)
-- TOEIC 700+ • Elementary Algorithm (Big-O Coding) • Tester certificate
-
----
-
 <details>
 <summary><b>🚀 Featured Projects</b></summary>
 <br/>
